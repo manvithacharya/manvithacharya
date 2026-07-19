@@ -1,5 +1,5 @@
 # 💫 About Me:
-Im an Engineering Student
+Im an Engineering Student.
 passionate on VLSI/FPGA Designs
 
 
